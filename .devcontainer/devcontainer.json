@@ -24,6 +24,11 @@
     "LC_ALL": "C.UTF-8",
     "TERM": "xterm-256color"
   },
+  "features": {
+	"ghcr.io/devcontainers/features/sshd:1": {
+		"version": "latest"
+	}
+},
   "customizations": {
     "vscode": {
       "extensions": ["ms-python.python"],
